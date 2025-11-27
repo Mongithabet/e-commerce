@@ -11,7 +11,7 @@
     "jquery-plugin": "0.0.0-ignored",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
-    "react-scripts": "3.4.1",
+    "react-scripts": "5.0.1",
     "react-slick": "^0.25.2",
     "react-slideshow-image": "^1.4.0"
   },
